@@ -1,0 +1,11 @@
+# Source references
+
+| Data provider and publication | Material used | Traceability |
+| --- | --- | --- |
+| Unit Trust Association of Sri Lanka (UTASL), [Monthly Performance Reports](https://www.utasl.lk/performance-reports/) | Fund-level NAV, fund names and categories, management companies, holder counts, selected flow fields, and year-to-date returns for the CSE All Share Index and S&P Sri Lanka 20. The package uses 33 monthly reports between January 2024 and October 2026. | `source_manifest.csv` lists included report names, dates, and extraction counts. Fund and benchmark records retain report filenames and page numbers. An example is the [June 2024 Performance Summary](https://www.utasl.lk/wp-content/uploads/publications/Performance-2024-06.pdf). |
+| Central Bank of Sri Lanka (CBSL), [Monthly Economic Indicators](https://www.cbsl.gov.lk/statistics/economic-indicators/monthly-indicators) | Monthly CCPI, core CCPI, inflation, Treasury bill yields, USD/LKR monthly average and selected policy observations, January 2023–October 2026. | `macro_source_pdf` records the source file. August 2025 is marked as recovered from the [August 2026 publication](https://www.cbsl.gov.lk/en/node/20954) prior-year comparison in `MEI_202608_e_r.pdf`. |
+| Central Bank of Sri Lanka (CBSL), [Monetary Sector statistical tables](https://www.cbsl.gov.lk/en/statistics/statistical-tables/monetary-sector) | Monthly policy-rate data used to construct the historical policy variables. | `policy_source` records `table4.04_20261113.xlsx` where used or `MEI PDF` for October 2026. The filename is the supplied workbook identifier. |
+
+Suggested attribution: **MyMoneyIn, Sri Lankan Unit Trust & Macroeconomic Dataset (2024–2026). Integrated from UTASL Monthly Performance Reports and CBSL Monthly Economic Indicators and Monetary Sector statistical tables.**
+
+The record dates refer to the month being reported. Release timestamps and subsequent revisions have not been audited report by report. Source filenames in the CSVs are preserved as supplied and may not exactly match names used in the public download URLs. Confirm any third-party rights associated with stock-index benchmark figures alongside UTASL and CBSL redistribution terms.

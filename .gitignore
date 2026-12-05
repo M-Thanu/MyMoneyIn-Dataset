@@ -1,0 +1,41 @@
+# Data access and publication staging
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.gz
+*.7z
+*.rar
+*.joblib
+*.pkl
+*.ipynb
+inputs/
+reports/
+raw/
+private/
+staging/
+publication-staging/
+local-data/
+build/
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*
+secrets*
+kaggle.json
+# Python and editor output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
